@@ -17,10 +17,10 @@ function App() {
       console.log(user);
       setLoading(false);
       if (user) {
-        setUser(user)
+        setUser(user);
       }
-  })
-}, []);
+    });
+  }, []);
   function register() {
     console.log("register");
     createUserWithEmailAndPassword(auth, "email@email.com", "test123")
@@ -43,8 +43,8 @@ function App() {
   }
 
   function logout() {
-    signOut(auth)
-     setUser({})
+    signOut(auth);
+    setUser({});
   }
 
   return (
@@ -52,7 +52,7 @@ function App() {
       <button onClick={register}>Register</button>
       <button onClick={login}>Login</button>
       <button onClick={logout}>Logout</button>
-      {loading ? 'loading...' : user.email}
+      {loading ? "loading..." : user.email}
     </div>
   );
 }

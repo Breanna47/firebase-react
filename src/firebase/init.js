@@ -13,7 +13,7 @@ const firebaseConfig = {
   storageBucket: "fir-d860e.firebasestorage.app",
   messagingSenderId: "38082781617",
   appId: "1:38082781617:web:df5fe66b8d02849c505d90",
-  measurementId: "G-2V5F0X4RGD"
+  measurementId: "G-2V5F0X4RGD",
 };
 
 // Initialize Firebase
